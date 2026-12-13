@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="150" viewBox="0 0 580 150" role="img" aria-labelledby="title desc">
+  <title id="title">Nest · 租房 Agent</title>
+  <desc id="desc">Spring Boot rental agent with LangChain4j tool calling and hybrid retrieval. 9 modules, 132 tests.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d0718"/><stop offset="1" stop-color="#07040d"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff3d9a"/><stop offset="1" stop-color="#4de8ff"/></linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4de8ff" stop-opacity="0"/><stop offset=".5" stop-color="#4de8ff" stop-opacity=".18"/><stop offset="1" stop-color="#ff3d9a" stop-opacity="0"/></linearGradient>
+    <style>
+      .scan{animation:scan 5.5s linear infinite}
+      @keyframes scan{0%{transform:translateX(-90px);opacity:0}15%{opacity:1}85%{opacity:.8}100%{transform:translateX(650px);opacity:0}}
+      .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.6s ease-in-out infinite}
+      @keyframes tw{50%{opacity:.25;transform:scale(.65) rotate(45deg)}}
+      .edge{animation:edge 4s ease-in-out infinite}
+      @keyframes edge{50%{opacity:.35}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="579" height="149" fill="url(#bg)" stroke="#f6f0ff" stroke-opacity=".12"/>
+  <rect x="14" y="22" width="4" height="106" fill="url(#bar)"/>
+  <path d="M0 1h580" stroke="#ff3d9a" stroke-opacity=".55"/>
+  <g stroke="#ff3d9a" stroke-opacity=".06"><path d="M0 38h580M0 76h580M0 114h580M96 0v150M192 0v150M288 0v150M384 0v150M480 0v150"/></g>
+  <rect class="scan" x="-80" y="0" width="80" height="150" fill="url(#scan)"/>
+  <text x="38" y="49" font-family="Arial Narrow, Bahnschrift, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#f6f0ff" letter-spacing="1">NEST</text>
+  <text x="108" y="48" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11" fill="#4de8ff">租房 Agent</text>
+  <path class="tw" d="M548,25 Q549.54,30.46 555,32 Q549.54,33.54 548,39 Q546.46,33.54 541,32 Q546.46,30.46 548,25Z" fill="#4de8ff" opacity=".8"/>
+  <text x="38" y="79" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b9abc7">Spring Boot 多模块承接房源、订单、钱包与聊天；LangChain4j 负责工具</text>
+  <text x="38" y="98" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b9abc7">调用，混合检索回答租房规则，SSE 把多轮对话推回 Vue 3 前端。</text>
+  <circle cx="43" cy="124" r="3.5" fill="#ff3d9a"/>
+  <text x="53" y="128" font-size="10.5" fill="#cbbdda">Java 21</text>
+  <circle cx="118" cy="124" r="3.5" fill="#4de8ff"/>
+  <text x="128" y="128" font-size="10.5" fill="#cbbdda">Spring Boot</text>
+  <text x="350" y="128" font-size="10" fill="#887a9b">132 TESTS / 9 MODULES</text>
+  <text x="548" y="128" text-anchor="end" font-size="10.5" fill="#ffb454">★ 3</text>
+  <rect class="edge" x=".5" y=".5" width="579" height="149" fill="none" stroke="#ff3d9a" stroke-opacity=".45"/>
+</svg>

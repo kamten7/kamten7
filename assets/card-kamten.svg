@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="150" viewBox="0 0 580 150" role="img" aria-labelledby="title desc">
+  <title id="title">kamten-Bot · 陪伴 Agent</title>
+  <desc id="desc">Python async companion agent with persona, dual-pool memory, multimodal vision and Web / CLI / QQ channels.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d0718"/><stop offset="1" stop-color="#07040d"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4de8ff"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff3d9a" stop-opacity="0"/><stop offset=".5" stop-color="#ff3d9a" stop-opacity=".18"/><stop offset="1" stop-color="#4de8ff" stop-opacity="0"/></linearGradient>
+    <style>
+      .scan{animation:scan 6.2s 1.2s linear infinite}
+      @keyframes scan{0%{transform:translateX(-90px);opacity:0}15%{opacity:1}85%{opacity:.8}100%{transform:translateX(650px);opacity:0}}
+      .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.6s 1.2s ease-in-out infinite}
+      @keyframes tw{50%{opacity:.25;transform:scale(.65) rotate(45deg)}}
+      .edge{animation:edge 4s 1.2s ease-in-out infinite}
+      @keyframes edge{50%{opacity:.35}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <rect x=".5" y=".5" width="579" height="149" fill="url(#bg)" stroke="#f6f0ff" stroke-opacity=".12"/>
+  <rect x="14" y="22" width="4" height="106" fill="url(#bar)"/>
+  <path d="M0 1h580" stroke="#4de8ff" stroke-opacity=".55"/>
+  <g stroke="#4de8ff" stroke-opacity=".06"><path d="M0 38h580M0 76h580M0 114h580M96 0v150M192 0v150M288 0v150M384 0v150M480 0v150"/></g>
+  <rect class="scan" x="-80" y="0" width="80" height="150" fill="url(#scan)"/>
+  <text x="38" y="49" font-family="Arial Narrow, Bahnschrift, Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#f6f0ff" letter-spacing=".5">KAMTEN-BOT</text>
+  <text x="190" y="48" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11" fill="#ff3d9a">陪伴 Agent</text>
+  <path class="tw" d="M548,25 Q549.54,30.46 555,32 Q549.54,33.54 548,39 Q546.46,33.54 541,32 Q546.46,30.46 548,25Z" fill="#ff3d9a" opacity=".8"/>
+  <text x="38" y="79" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b9abc7">Python 异步 Agent 运行时：固定人设、随作息变化的精力、语义与关键词</text>
+  <text x="38" y="98" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11.5" fill="#b9abc7">双池记忆、多模态视觉，以及 Web / CLI / QQ 三个入口。</text>
+  <circle cx="43" cy="124" r="3.5" fill="#4de8ff"/>
+  <text x="53" y="128" font-size="10.5" fill="#cbbdda">Python 3.11</text>
+  <circle cx="126" cy="124" r="3.5" fill="#ff3d9a"/>
+  <text x="136" y="128" font-size="10.5" fill="#cbbdda">FastAPI</text>
+  <text x="350" y="128" font-size="10" fill="#887a9b">40 TESTS / 16 PACKAGES</text>
+  <text x="548" y="128" text-anchor="end" font-size="10.5" fill="#ffb454">★ 1</text>
+  <rect class="edge" x=".5" y=".5" width="579" height="149" fill="none" stroke="#4de8ff" stroke-opacity=".45"/>
+</svg>

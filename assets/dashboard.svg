@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
   <title id="title">kamten7 contribution atlas</title>
-  <desc id="desc">Cyberpunk contribution dashboard: 428 contributions, 5 day current streak, 13 day longest streak, 23 stars across 23 repositories, a 30 week activity chart and language spectrum.</desc>
+  <desc id="desc">Cyberpunk contribution dashboard: 430 contributions, 5 day current streak, 13 day longest streak, 16 stars across 12 public repositories, a 30 week activity chart and language spectrum.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#07040d"/><stop offset=".55" stop-color="#0d0718"/><stop offset="1" stop-color="#12081c"/>
@@ -43,7 +43,7 @@
   <g class="up" style="animation-delay:.08s">
     <rect x="56" y="108" width="3" height="62" fill="#ff3d9a"/>
     <text x="72" y="124" font-size="12" fill="#a294b5">年度贡献</text>
-    <text x="70" y="166" font-family="'Arial Narrow','Bahnschrift','Segoe UI',sans-serif" font-size="40" font-weight="700" fill="#f6f0ff">428</text>
+    <text x="70" y="166" font-family="'Arial Narrow','Bahnschrift','Segoe UI',sans-serif" font-size="40" font-weight="700" fill="#f6f0ff">430</text>
     <text x="158" y="166" font-size="12" fill="#ff3d9a">次</text>
   </g>
   <g class="up" style="animation-delay:.16s">
@@ -61,8 +61,8 @@
   <g class="up" style="animation-delay:.32s">
     <rect x="788" y="108" width="3" height="62" fill="#ffb454"/>
     <text x="804" y="124" font-size="12" fill="#a294b5">收获星标</text>
-    <text x="802" y="166" font-family="'Arial Narrow','Bahnschrift','Segoe UI',sans-serif" font-size="40" font-weight="700" fill="#f6f0ff">23</text>
-    <text x="866" y="166" font-size="11" fill="#ffb454">★ / 23 仓库</text>
+    <text x="802" y="166" font-family="'Arial Narrow','Bahnschrift','Segoe UI',sans-serif" font-size="40" font-weight="700" fill="#f6f0ff">16</text>
+    <text x="866" y="166" font-size="11" fill="#ffb454">★ / 12 仓库</text>
   </g>
 
   <text x="56" y="214" font-size="11" fill="#887a9b" letter-spacing="1">近 30 周 / 提交节奏</text>
@@ -76,8 +76,8 @@
     <text x="20" y="299">35</text>
     <text x="20" y="363">0</text>
   </g>
-  <path d="M56.0,360.0 C59.8,360.0 71.2,363.0 78.8,360.0 C86.3,357.0 93.9,344.8 101.5,341.7 C109.1,338.7 116.7,339.0 124.3,341.7 C131.9,344.5 139.4,358.2 147.0,358.2 C154.6,358.2 162.2,353.9 169.8,341.7 C177.4,329.5 185.0,286.9 192.6,285.0 C200.1,283.2 207.7,318.6 215.3,330.7 C222.9,342.9 230.5,353.3 238.1,358.2 C245.7,363.0 253.2,359.7 260.8,360.0 C268.4,360.3 276.0,360.0 283.6,360.0 C291.2,360.0 298.8,360.0 306.3,360.0 C313.9,360.0 321.5,360.0 329.1,360.0 C336.7,360.0 344.3,366.7 351.9,360.0 C359.4,353.3 367.0,330.1 374.6,319.8 C382.2,309.4 389.8,304.8 397.4,297.8 C405.0,290.8 412.6,274.4 420.1,277.7 C427.7,281.1 435.3,306.4 442.9,317.9 C450.5,329.5 458.1,341.1 465.7,347.2 C473.2,353.3 480.8,352.4 488.4,354.5 C496.0,356.6 503.6,363.4 511.2,360.0 C518.8,356.6 526.3,339.9 533.9,334.4 C541.5,328.9 549.1,322.8 556.7,327.1 C564.3,331.4 571.9,356.6 579.4,360.0 C587.0,363.4 594.6,354.8 602.2,347.2 C609.8,339.6 617.4,318.9 625.0,314.3 C632.6,309.7 640.1,322.2 647.7,319.8 C655.3,317.3 662.9,314.3 670.5,299.7 C678.1,285.0 685.7,223.5 693.2,232.0 C700.8,240.5 712.2,331.0 716.0,350.9 L716.0,360 L56,360 Z" fill="url(#area)"/>
-  <path class="draw" pathLength="1" d="M56.0,360.0 C59.8,360.0 71.2,363.0 78.8,360.0 C86.3,357.0 93.9,344.8 101.5,341.7 C109.1,338.7 116.7,339.0 124.3,341.7 C131.9,344.5 139.4,358.2 147.0,358.2 C154.6,358.2 162.2,353.9 169.8,341.7 C177.4,329.5 185.0,286.9 192.6,285.0 C200.1,283.2 207.7,318.6 215.3,330.7 C222.9,342.9 230.5,353.3 238.1,358.2 C245.7,363.0 253.2,359.7 260.8,360.0 C268.4,360.3 276.0,360.0 283.6,360.0 C291.2,360.0 298.8,360.0 306.3,360.0 C313.9,360.0 321.5,360.0 329.1,360.0 C336.7,360.0 344.3,366.7 351.9,360.0 C359.4,353.3 367.0,330.1 374.6,319.8 C382.2,309.4 389.8,304.8 397.4,297.8 C405.0,290.8 412.6,274.4 420.1,277.7 C427.7,281.1 435.3,306.4 442.9,317.9 C450.5,329.5 458.1,341.1 465.7,347.2 C473.2,353.3 480.8,352.4 488.4,354.5 C496.0,356.6 503.6,363.4 511.2,360.0 C518.8,356.6 526.3,339.9 533.9,334.4 C541.5,328.9 549.1,322.8 556.7,327.1 C564.3,331.4 571.9,356.6 579.4,360.0 C587.0,363.4 594.6,354.8 602.2,347.2 C609.8,339.6 617.4,318.9 625.0,314.3 C632.6,309.7 640.1,322.2 647.7,319.8 C655.3,317.3 662.9,314.3 670.5,299.7 C678.1,285.0 685.7,223.5 693.2,232.0 C700.8,240.5 712.2,331.0 716.0,350.9" fill="none" stroke="url(#line)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M56.0,360.0 C59.8,360.0 71.2,363.0 78.8,360.0 C86.3,357.0 93.9,344.8 101.5,341.7 C109.1,338.7 116.7,339.0 124.3,341.7 C131.9,344.5 139.4,358.2 147.0,358.2 C154.6,358.2 162.2,353.9 169.8,341.7 C177.4,329.5 185.0,286.9 192.6,285.0 C200.1,283.2 207.7,318.6 215.3,330.7 C222.9,342.9 230.5,353.3 238.1,358.2 C245.7,363.0 253.2,359.7 260.8,360.0 C268.4,360.3 276.0,360.0 283.6,360.0 C291.2,360.0 298.8,360.0 306.3,360.0 C313.9,360.0 321.5,360.0 329.1,360.0 C336.7,360.0 344.3,366.7 351.9,360.0 C359.4,353.3 367.0,330.1 374.6,319.8 C382.2,309.4 389.8,304.8 397.4,297.8 C405.0,290.8 412.6,274.4 420.1,277.7 C427.7,281.1 435.3,306.4 442.9,317.9 C450.5,329.5 458.1,341.1 465.7,347.2 C473.2,353.3 480.8,352.4 488.4,354.5 C496.0,356.6 503.6,363.4 511.2,360.0 C518.8,356.6 526.3,339.9 533.9,334.4 C541.5,328.9 549.1,322.8 556.7,327.1 C564.3,331.4 571.9,356.6 579.4,360.0 C587.0,363.4 594.6,354.8 602.2,347.2 C609.8,339.6 617.4,318.9 625.0,314.3 C632.6,309.7 640.1,322.2 647.7,319.8 C655.3,317.3 662.9,314.3 670.5,299.7 C678.1,285.0 685.7,224.1 693.2,232.0 C700.8,239.9 712.2,328.0 716.0,347.2 L716.0,360 L56,360 Z" fill="url(#area)"/>
+  <path class="draw" pathLength="1" d="M56.0,360.0 C59.8,360.0 71.2,363.0 78.8,360.0 C86.3,357.0 93.9,344.8 101.5,341.7 C109.1,338.7 116.7,339.0 124.3,341.7 C131.9,344.5 139.4,358.2 147.0,358.2 C154.6,358.2 162.2,353.9 169.8,341.7 C177.4,329.5 185.0,286.9 192.6,285.0 C200.1,283.2 207.7,318.6 215.3,330.7 C222.9,342.9 230.5,353.3 238.1,358.2 C245.7,363.0 253.2,359.7 260.8,360.0 C268.4,360.3 276.0,360.0 283.6,360.0 C291.2,360.0 298.8,360.0 306.3,360.0 C313.9,360.0 321.5,360.0 329.1,360.0 C336.7,360.0 344.3,366.7 351.9,360.0 C359.4,353.3 367.0,330.1 374.6,319.8 C382.2,309.4 389.8,304.8 397.4,297.8 C405.0,290.8 412.6,274.4 420.1,277.7 C427.7,281.1 435.3,306.4 442.9,317.9 C450.5,329.5 458.1,341.1 465.7,347.2 C473.2,353.3 480.8,352.4 488.4,354.5 C496.0,356.6 503.6,363.4 511.2,360.0 C518.8,356.6 526.3,339.9 533.9,334.4 C541.5,328.9 549.1,322.8 556.7,327.1 C564.3,331.4 571.9,356.6 579.4,360.0 C587.0,363.4 594.6,354.8 602.2,347.2 C609.8,339.6 617.4,318.9 625.0,314.3 C632.6,309.7 640.1,322.2 647.7,319.8 C655.3,317.3 662.9,314.3 670.5,299.7 C678.1,285.0 685.7,224.1 693.2,232.0 C700.8,239.9 712.2,328.0 716.0,347.2" fill="none" stroke="url(#line)" stroke-width="2.6" stroke-linecap="round"/>
   <g>
     <circle cx="693.2413793103449" cy="232" r="7" fill="#ff3d9a" opacity=".22"/>
     <circle cx="693.2413793103449" cy="232" r="3" fill="#ff3d9a"/>
@@ -88,36 +88,36 @@
 
   <line x1="780" y1="232" x2="780" y2="390" stroke="#f6f0ff" stroke-opacity=".08"/>
   <circle cx="936" cy="298" r="62" fill="none" stroke="#f6f0ff" stroke-opacity=".08" stroke-width="14"/>
-  <circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#ff3d9a" stroke-width="14" stroke-linecap="butt" stroke-dasharray="158.9 230.6" stroke-dashoffset="0.0" transform="rotate(-90 936 298)" style="animation-delay:0.50s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#4de8ff" stroke-width="14" stroke-linecap="butt" stroke-dasharray="92.3 297.2" stroke-dashoffset="-158.9" transform="rotate(-90 936 298)" style="animation-delay:0.82s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#8b5cf6" stroke-width="14" stroke-linecap="butt" stroke-dasharray="55.7 333.9" stroke-dashoffset="-251.3" transform="rotate(-90 936 298)" style="animation-delay:1.00s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#ffb454" stroke-width="14" stroke-linecap="butt" stroke-dasharray="51.8 337.7" stroke-dashoffset="-307.0" transform="rotate(-90 936 298)" style="animation-delay:1.11s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#5eead4" stroke-width="14" stroke-linecap="butt" stroke-dasharray="17.1 372.4" stroke-dashoffset="-358.8" transform="rotate(-90 936 298)" style="animation-delay:1.22s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#6f637f" stroke-width="14" stroke-linecap="butt" stroke-dasharray="13.6 375.9" stroke-dashoffset="-375.9" transform="rotate(-90 936 298)" style="animation-delay:1.25s"/>
+  <circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#ff3d9a" stroke-width="14" stroke-linecap="butt" stroke-dasharray="147.3 242.3" stroke-dashoffset="0.0" transform="rotate(-90 936 298)" style="animation-delay:0.50s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#4de8ff" stroke-width="14" stroke-linecap="butt" stroke-dasharray="114.9 274.6" stroke-dashoffset="-147.3" transform="rotate(-90 936 298)" style="animation-delay:0.79s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#8b5cf6" stroke-width="14" stroke-linecap="butt" stroke-dasharray="54.9 334.6" stroke-dashoffset="-262.2" transform="rotate(-90 936 298)" style="animation-delay:1.02s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#ffb454" stroke-width="14" stroke-linecap="butt" stroke-dasharray="52.2 337.4" stroke-dashoffset="-317.1" transform="rotate(-90 936 298)" style="animation-delay:1.13s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#5eead4" stroke-width="14" stroke-linecap="butt" stroke-dasharray="7.8 381.8" stroke-dashoffset="-369.3" transform="rotate(-90 936 298)" style="animation-delay:1.24s"/><circle class="arc" cx="936" cy="298" r="62" fill="none" stroke="#6f637f" stroke-width="14" stroke-linecap="butt" stroke-dasharray="12.5 377.1" stroke-dashoffset="-377.1" transform="rotate(-90 936 298)" style="animation-delay:1.25s"/>
   <text x="936" y="300" text-anchor="middle" font-family="'Arial Narrow','Bahnschrift','Segoe UI',sans-serif" font-size="26" font-weight="700" fill="#f6f0ff">6</text>
   <text x="936" y="318" text-anchor="middle" font-size="9" fill="#887a9b">LANGUAGES</text>
   <text x="936" y="218" text-anchor="middle" font-size="10" fill="#a294b5">语言光谱 / 按代码量</text>
   <g class="up" style="animation-delay:0.55s">
     <rect x="1024" y="227" width="8" height="8" fill="#ff3d9a"/>
     <text x="1040" y="236" font-size="12" fill="#cbbdda">Java</text>
-    <text x="1152" y="236" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">40.8%</text>
+    <text x="1152" y="236" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">37.8%</text>
   </g><g class="up" style="animation-delay:0.62s">
     <rect x="1024" y="251" width="8" height="8" fill="#4de8ff"/>
     <text x="1040" y="260" font-size="12" fill="#cbbdda">JavaScript</text>
-    <text x="1152" y="260" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">23.7%</text>
+    <text x="1152" y="260" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">29.5%</text>
   </g><g class="up" style="animation-delay:0.69s">
     <rect x="1024" y="275" width="8" height="8" fill="#8b5cf6"/>
-    <text x="1040" y="284" font-size="12" fill="#cbbdda">Python</text>
-    <text x="1152" y="284" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">14.3%</text>
+    <text x="1040" y="284" font-size="12" fill="#cbbdda">Vue</text>
+    <text x="1152" y="284" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">14.1%</text>
   </g><g class="up" style="animation-delay:0.76s">
     <rect x="1024" y="299" width="8" height="8" fill="#ffb454"/>
-    <text x="1040" y="308" font-size="12" fill="#cbbdda">Vue</text>
-    <text x="1152" y="308" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">13.3%</text>
+    <text x="1040" y="308" font-size="12" fill="#cbbdda">Python</text>
+    <text x="1152" y="308" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">13.4%</text>
   </g><g class="up" style="animation-delay:0.83s">
     <rect x="1024" y="323" width="8" height="8" fill="#5eead4"/>
     <text x="1040" y="332" font-size="12" fill="#cbbdda">TypeScript</text>
-    <text x="1152" y="332" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">4.4%</text>
+    <text x="1152" y="332" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">2.0%</text>
   </g><g class="up" style="animation-delay:0.90s">
     <rect x="1024" y="347" width="8" height="8" fill="#6f637f"/>
     <text x="1040" y="356" font-size="12" fill="#cbbdda">Other</text>
-    <text x="1152" y="356" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">3.5%</text>
+    <text x="1152" y="356" font-size="11" fill="#887a9b" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">3.2%</text>
   </g>
 
-  <text x="56" y="414" font-family="'Cascadia Code',Consolas,monospace" font-size="8" letter-spacing="1" fill="#6f637f">SOURCE / GITHUB GRAPHQL · 74 ACTIVE DAYS · 23 REPOS</text>
+  <text x="56" y="414" font-family="'Cascadia Code',Consolas,monospace" font-size="8" letter-spacing="1" fill="#6f637f">SOURCE / GITHUB GRAPHQL · 74 ACTIVE DAYS · 12 REPOS</text>
   <text x="1144" y="414" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace" font-size="8" letter-spacing="1" fill="#6f637f">JAVA / SPRING BOOT / AGENT</text>
 </svg>

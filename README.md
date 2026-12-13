@@ -14,29 +14,21 @@
 
 ### 贡献图谱
 
-<img src="./assets/dashboard.svg" width="100%" alt="kamten7 年度贡献图谱：428 次贡献、当前连击 5 天、最长连击 13 天、23 个星标、语言分布与近 30 周提交曲线" />
+<img src="./assets/dashboard.svg" width="100%" alt="kamten7 年度贡献图谱：430 次贡献、当前连击 5 天、最长连击 13 天、16 个星标 / 12 个公开仓库、语言分布与近 30 周提交曲线" />
 
 <img src="./assets/snake.svg" width="100%" alt="kamten7 贡献贪吃蛇：霓虹蛇沿一年贡献格移动" />
 
 ### 现在做
 
-| 项目 | 我在做什么 | 数据 |
-| --- | --- | --- |
-| **[Nest](https://github.com/kamten7/Nest_Backend)** | 租房 Agent：Spring Boot 多模块承接房源、订单、钱包与聊天；LangChain4j 负责工具调用，混合检索回答租房规则，SSE 推送多轮对话。 | `9` 个模块 / `132` 个测试 |
-| **[kamten-Bot](https://github.com/kamten7/kamten-bot)** | 陪伴 Agent：Python 异步运行时，固定人设、精力、语义与关键词双池记忆、多模态视觉，Web / CLI / QQ 三个入口。 | `16` 个包 / `40` 个测试模块 |
+<a href="https://github.com/kamten7/Nest_Backend"><img src="./assets/card-nest.svg" width="49%" alt="Nest · 租房 Agent：9 个模块、132 个测试" /></a>
+<a href="https://github.com/kamten7/kamten-bot"><img src="./assets/card-kamten.svg" width="49%" alt="kamten-Bot · 陪伴 Agent：16 个包、40 个测试模块" /></a>
 
 ### 技术栈
 
-`Java 21` `Spring Boot` `LangChain4j` `Python 3.11` `FastAPI` `PostgreSQL` `Redis` `Docker` `Vue 3`
-
-### 主页
-
-<a href="https://kamten7.github.io/kamten7/">
-  <img src="./assets/profile-preview.png" width="100%" alt="kamten7 个人主页预览" />
-</a>
+<img src="./assets/stack.svg" width="100%" alt="技术栈：Java 21、Spring Boot、LangChain4j、Python 3.11、FastAPI、PostgreSQL、Redis、Docker、Vue 3、Agent、Hybrid RAG、SSE" />
 
 ### 联系
 
 [邮箱](mailto:linchaofeng05@outlook.com) · [GitHub](https://github.com/kamten7)
 
-<sub>Java 后端 → Agent 开发 · 2026</sub>
+<img src="./assets/footer.svg" width="100%" alt="kamten7 · Java 后端 → Agent 开发 · 2026" />

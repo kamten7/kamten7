@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-labelledby="title desc">
+  <title id="title">kamten7 · 技术栈</title>
+  <desc id="desc">Scrolling stack strip: Java, Spring Boot, LangChain4j, Python, FastAPI, PostgreSQL, Redis, Docker, Vue and more.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#07040d"/><stop offset=".5" stop-color="#0d0718"/><stop offset="1" stop-color="#07040d"/></linearGradient>
+    <g id="items">
+      <g transform="translate(0,0)"><circle cx="14" cy="32" r="3" fill="#ff3d9a"/><text x="26" y="36" font-size="12" fill="#cbbdda">JAVA 21</text></g>
+      <g transform="translate(150,0)"><circle cx="14" cy="32" r="3" fill="#4de8ff"/><text x="26" y="36" font-size="12" fill="#cbbdda">SPRING BOOT</text></g>
+      <g transform="translate(310,0)"><circle cx="14" cy="32" r="3" fill="#8b5cf6"/><text x="26" y="36" font-size="12" fill="#cbbdda">LANGCHAIN4J</text></g>
+      <g transform="translate(476,0)"><circle cx="14" cy="32" r="3" fill="#ffb454"/><text x="26" y="36" font-size="12" fill="#cbbdda">PYTHON 3.11</text></g>
+      <g transform="translate(640,0)"><circle cx="14" cy="32" r="3" fill="#4de8ff"/><text x="26" y="36" font-size="12" fill="#cbbdda">FASTAPI</text></g>
+      <g transform="translate(782,0)"><circle cx="14" cy="32" r="3" fill="#ff3d9a"/><text x="26" y="36" font-size="12" fill="#cbbdda">POSTGRESQL</text></g>
+      <g transform="translate(936,0)"><circle cx="14" cy="32" r="3" fill="#ff3d9a"/><text x="26" y="36" font-size="12" fill="#cbbdda">REDIS</text></g>
+      <g transform="translate(1050,0)"><circle cx="14" cy="32" r="3" fill="#4de8ff"/><text x="26" y="36" font-size="12" fill="#cbbdda">DOCKER</text></g>
+      <g transform="translate(1190,0)"><circle cx="14" cy="32" r="3" fill="#8b5cf6"/><text x="26" y="36" font-size="12" fill="#cbbdda">VUE 3</text></g>
+      <g transform="translate(1310,0)"><circle cx="14" cy="32" r="3" fill="#5eead4"/><text x="26" y="36" font-size="12" fill="#cbbdda">AGENT</text></g>
+      <g transform="translate(1430,0)"><circle cx="14" cy="32" r="3" fill="#ffb454"/><text x="26" y="36" font-size="12" fill="#cbbdda">HYBRID RAG</text></g>
+      <g transform="translate(1580,0)"><circle cx="14" cy="32" r="3" fill="#4de8ff"/><text x="26" y="36" font-size="12" fill="#cbbdda">SSE</text></g>
+    </g>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#07040d"/><stop offset=".08" stop-color="#07040d" stop-opacity="0"/><stop offset=".92" stop-color="#07040d" stop-opacity="0"/><stop offset="1" stop-color="#07040d"/></linearGradient>
+    <style>
+      .track{animation:slide 26s linear infinite}
+      @keyframes slide{to{transform:translateX(-1800px)}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <rect width="1200" height="64" fill="url(#bg)"/>
+  <rect x="0" y=".5" width="1200" height="63" fill="none" stroke="#f6f0ff" stroke-opacity=".12"/>
+  <g font-family="Cascadia Code, Consolas, Microsoft YaHei, monospace">
+    <g class="track">
+      <use href="#items"/>
+      <use href="#items" x="1800"/>
+    </g>
+  </g>
+  <rect width="1200" height="64" fill="url(#fade)" pointer-events="none"/>
+  <rect x="0" y=".5" width="1200" height="1" fill="#ff3d9a" opacity=".55"/>
+  <rect x="0" y="62" width="1200" height="1" fill="#4de8ff" opacity=".25"/>
+</svg>
