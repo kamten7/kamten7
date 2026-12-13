@@ -132,7 +132,9 @@
 
   /* projects: D's row layout, C's skin */
   .systems{border-top:1px solid var(--line-2)}
-  .system{display:grid;grid-template-columns:58px 1.02fr 1.35fr 150px;gap:28px;align-items:start;padding:30px 0;border-bottom:1px solid var(--line);position:relative;transition:background .25s,color .25s,padding .25s}
+  .system{display:grid;grid-template-columns:58px 1.02fr 1.35fr 150px;gap:28px;align-items:start;padding:30px 0;border-bottom:1px solid var(--line);position:relative;overflow:hidden;transition:background .25s,color .25s,padding .25s}
+  .system::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(77,232,255,.07),transparent);transform:translateX(-120%);animation:row-scan 7.5s linear infinite}
+  @keyframes row-scan{0%{transform:translateX(-120%)}58%,100%{transform:translateX(120%)}}
   .system::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:linear-gradient(var(--pink),var(--violet));opacity:0;transition:opacity .25s}
   .system:hover{background:linear-gradient(90deg,rgba(255,61,154,.08),rgba(139,92,246,.035) 45%,transparent);padding-left:14px;padding-right:10px}
   .system:hover::before{opacity:1}
@@ -151,6 +153,8 @@
   .blog{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;border-top:1px solid var(--line-2);padding-top:30px}
   .atlas{display:flex;flex-direction:column;gap:16px;border-top:1px solid var(--line-2);padding-top:22px;overflow-x:auto}
   .atlas img{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--bg)}
+  .featured{position:relative;overflow:hidden}
+  .featured::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,61,154,.055),transparent);transform:translateX(-120%);animation:row-scan 9s 1.2s linear infinite}
   .featured .meta{display:flex;gap:16px;align-items:center;font-size:10px;color:var(--dim)}
   .featured .meta em{font-style:normal;color:var(--pink)}
   .featured h3{margin:18px 0 0;font-size:clamp(34px,4.4vw,54px);line-height:1.15;letter-spacing:-.045em;font-weight:600}
