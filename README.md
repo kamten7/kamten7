@@ -1,21 +1,36 @@
-<img src="./assets/header.svg" alt="kamten7 · Java 后端 · AI Agents。擅长 Java 后端开发，也有 AI Agent 应用开发经验。" width="100%" />
+<div align="center">
+  <a href="https://kamten7.github.io/">
+    <img src="./assets/header.svg" width="100%" alt="kamten7 · Java 后端开发，正在转向 Agent 开发" />
+  </a>
+  <p><strong>Java 后端开发，正在转向 Agent 开发。</strong><br />做后端系统，也做 Agent 应用：把业务边界、检索和工具调用放进能跑起来、也能验证的系统里。</p>
+  <p>
+    <a href="https://kamten7.github.io/">个人主页</a>
+    ·
+    <a href="https://kamten7.github.io/blog/">博客</a>
+    ·
+    <a href="https://github.com/kamten7?tab=repositories">全部仓库</a>
+  </p>
+</div>
 
-## 精选项目
+### 现在做
 
-### Nest · 找房 Agent
+| 项目 | 我在做什么 | 数据 |
+| --- | --- | --- |
+| **[Nest](https://github.com/kamten7/Nest_Backend)** | 租房 Agent：Spring Boot 多模块承接房源、订单、钱包与聊天；LangChain4j 负责工具调用，混合检索回答租房规则，SSE 推送多轮对话。 | `9` 个模块 / `132` 个测试 |
+| **[kamten-Bot](https://github.com/kamten7/kamten-bot)** | 陪伴 Agent：Python 异步运行时，固定人设、精力、语义与关键词双池记忆、多模态视觉，Web / CLI / QQ 三个入口。 | `16` 个包 / `40` 个测试模块 |
 
-按预算和偏好查房源，遇到租房问题时检索知识库。
+### 技术栈
 
-[查看仓库 ↗](https://github.com/kamten7/Nest_Backend)
+`Java 21` `Spring Boot` `LangChain4j` `Python 3.11` `FastAPI` `PostgreSQL` `Redis` `Docker` `Vue 3`
 
----
+### 主页
 
-### 交易系统
+<a href="https://kamten7.github.io/">
+  <img src="./assets/profile-preview.png" width="100%" alt="kamten7 个人主页预览" />
+</a>
 
-覆盖下单、支付、物流和售后。\
-订单超时自动释放库存，若支付通知在关单后才到，系统会自动发起补偿退款。
+### 联系
 
----
+[邮箱](mailto:linchaofeng05@outlook.com) · [GitHub](https://github.com/kamten7)
 
-Java · Python · Spring Boot · LangChain4j\
-MySQL · Redis · Docker · Vue 3
+<sub>Java 后端 → Agent 开发 · 2026</sub>

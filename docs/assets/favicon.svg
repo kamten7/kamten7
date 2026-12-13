@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#07040d"/>
+  <rect x="8" y="8" width="48" height="48" fill="#ff3d9a"/>
+  <text x="17" y="41" fill="#07040d" font-family="Arial Narrow, Bahnschrift, Segoe UI, sans-serif" font-size="28" font-weight="700" letter-spacing="-2">K7</text>
+  <circle cx="52" cy="12" r="4" fill="#4de8ff"/>
+</svg>

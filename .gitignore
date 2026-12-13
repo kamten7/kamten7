@@ -3,3 +3,6 @@
 
 # WorkBuddy 工作区数据
 /.workbuddy/
+
+# 设计提案与本地截图工具（最终站点在 docs/）
+/design-proposals/

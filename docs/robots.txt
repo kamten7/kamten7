@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kamten7.github.io/sitemap.xml

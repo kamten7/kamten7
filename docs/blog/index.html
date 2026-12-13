@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>博客 · kamten7</title>
+<meta name="description" content="kamten7 的工程博客：记录做 Java 后端和 Agent 时遇到的问题与判断。">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://kamten7.github.io/blog/">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+  .blog-page{max-width:1040px;padding:84px 0 96px}
+  .blog-kicker{display:flex;justify-content:space-between;gap:20px;padding-bottom:13px;border-bottom:1px solid var(--line-2);font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--dim)}
+  .blog-kicker b{color:var(--pink);font-weight:400}
+  .blog-page h1{margin:36px 0 0;font-family:var(--narrow);font-size:clamp(64px,9vw,132px);line-height:.8;letter-spacing:-.06em;font-weight:700;text-transform:uppercase}
+  .blog-page h1 span{display:block;margin-top:12px;font-family:var(--sans);font-size:clamp(17px,2vw,24px);line-height:1.5;letter-spacing:0;text-transform:none;font-weight:500;color:var(--cyan)}
+  .blog-intro{max-width:620px;margin:28px 0 0;color:#b9abc7;font-size:14.5px;line-height:1.95}
+  .blog-list{margin-top:50px;border-top:1px solid var(--line-2)}
+  .blog-item{display:grid;grid-template-columns:54px 1fr auto;gap:24px;align-items:start;padding:26px 0;border-bottom:1px solid var(--line)}
+  .blog-item .no{font-family:var(--mono);font-size:10px;color:var(--pink);padding-top:6px}
+  .blog-item h2{margin:0;font-size:clamp(22px,2.7vw,32px);line-height:1.25;letter-spacing:-.035em;font-weight:600}
+  .blog-item p{margin:8px 0 0;max-width:680px;color:var(--muted);font-size:13px;line-height:1.8}
+  .blog-item .state{font-family:var(--mono);font-size:9px;letter-spacing:.08em;color:var(--dim);border:1px solid var(--line);padding:5px 7px;white-space:nowrap}
+  .blog-note{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+  .blog-note a{color:var(--pink);border-bottom:1px solid rgba(255,61,154,.45);padding-bottom:2px}
+  .blog-note a:hover{color:var(--cyan);border-color:var(--cyan)}
+  @media (max-width:700px){
+    .blog-page{padding:54px 0 70px}
+    .blog-item{grid-template-columns:32px 1fr;gap:12px}
+    .blog-item .state{grid-column:2;justify-self:start;margin-top:4px}
+    .blog-kicker{font-size:8px}
+  }
+</style>
+</head>
+<body>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="page">
+  <header>
+    <a class="brand" href="../" aria-label="返回 kamten7 主页">
+      <span class="mark">K7</span>
+      <span><b>kamten7</b><span>Java 后端 · 转向 Agent</span></span>
+    </a>
+    <nav>
+      <a href="../">主页</a>
+      <a href="../#work">项目</a>
+      <a class="repo" href="https://github.com/kamten7" target="_blank" rel="noreferrer">GITHUB ↗</a>
+    </nav>
+  </header>
+
+  <main class="blog-page">
+    <div class="blog-kicker"><span><b>02</b> / 博客</span><span>2026</span></div>
+    <h1>博客<span>第一篇文章正在准备中。后面会在这里记录做 Java 后端和 Agent 时的判断。</span></h1>
+    <p class="blog-intro">不是教程，是工程记录：为什么这样分层、为什么这里要拒绝模型、为什么这个失败要重试。等第一篇文章发出来之前，先看项目。</p>
+
+    <div class="blog-list">
+      <article class="blog-item">
+        <span class="no">01</span>
+        <div><h2>工具调用的边界</h2><p>让 Agent 在租房场景里少说多做：参数校验、失败回退与可观测性。</p></div>
+        <span class="state">筹备中</span>
+      </article>
+      <article class="blog-item">
+        <span class="no">02</span>
+        <div><h2>流式对话的服务端设计</h2><p>SSE、幂等与断线恢复：一轮对话在服务端到底经过什么。</p></div>
+        <span class="state">筹备中</span>
+      </article>
+      <article class="blog-item">
+        <span class="no">03</span>
+        <div><h2>混合检索不是向量检索的补丁</h2><p>关键词和向量各自解决什么问题，RRF 融合在租房知识库里怎么用。</p></div>
+        <span class="state">筹备中</span>
+      </article>
+      <article class="blog-item">
+        <span class="no">04</span>
+        <div><h2>把发布门做成工程习惯</h2><p>测试、格式检查、干启动和健康探针，如何用真实退出码决定能不能发。</p></div>
+        <span class="state">筹备中</span>
+      </article>
+    </div>
+
+    <p class="blog-note">想聊某个话题，或者想催更，直接发邮件：<a href="mailto:linchaofeng05@outlook.com">linchaofeng05@outlook.com</a></p>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <h2>联系方式</h2>
+      <div class="footer-links">
+        <a href="mailto:linchaofeng05@outlook.com">邮箱 <span>linchaofeng05@outlook.com ↗</span></a>
+        <a href="https://github.com/kamten7" target="_blank" rel="noreferrer">GitHub <span>@kamten7 ↗</span></a>
+      </div>
+    </div>
+    <div class="footer-mark" aria-hidden="true">KAMTEN7</div>
+    <div class="colophon"><span>KAMTEN7 / 博客 / 2026</span><span>Java 后端 → Agent 开发 · <a href="../">返回主页 ↑</a></span></div>
+  </footer>
+</div>
+</body>
+</html>
