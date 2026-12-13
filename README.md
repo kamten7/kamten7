@@ -1,12 +1,12 @@
 <div align="center">
-  <a href="https://kamten7.github.io/">
+  <a href="https://kamten7.github.io/kamten7/">
     <img src="./assets/header.svg" width="100%" alt="kamten7 · Java 后端开发，正在转向 Agent 开发" />
   </a>
   <p><strong>Java 后端开发，正在转向 Agent 开发。</strong><br />做后端系统，也做 Agent 应用：把业务边界、检索和工具调用放进能跑起来、也能验证的系统里。</p>
   <p>
-    <a href="https://kamten7.github.io/">个人主页</a>
+    <a href="https://kamten7.github.io/kamten7/">个人主页</a>
     ·
-    <a href="https://kamten7.github.io/blog/">博客</a>
+    <a href="https://kamten7.github.io/kamten7/blog/">博客</a>
     ·
     <a href="https://github.com/kamten7?tab=repositories">全部仓库</a>
   </p>
@@ -25,7 +25,7 @@
 
 ### 主页
 
-<a href="https://kamten7.github.io/">
+<a href="https://kamten7.github.io/kamten7/">
   <img src="./assets/profile-preview.png" width="100%" alt="kamten7 个人主页预览" />
 </a>
 
