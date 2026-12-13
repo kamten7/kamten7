@@ -12,6 +12,12 @@
   </p>
 </div>
 
+### 贡献图谱
+
+<img src="./assets/dashboard.svg" width="100%" alt="kamten7 年度贡献图谱：428 次贡献、当前连击 5 天、最长连击 13 天、23 个星标、语言分布与近 30 周提交曲线" />
+
+<img src="./assets/snake.svg" width="100%" alt="kamten7 贡献贪吃蛇：霓虹蛇沿一年贡献格移动" />
+
 ### 现在做
 
 | 项目 | 我在做什么 | 数据 |

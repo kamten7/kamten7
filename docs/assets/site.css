@@ -149,6 +149,8 @@
 
   /* blog */
   .blog{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;border-top:1px solid var(--line-2);padding-top:30px}
+  .atlas{display:flex;flex-direction:column;gap:16px;border-top:1px solid var(--line-2);padding-top:22px;overflow-x:auto}
+  .atlas img{display:block;width:100%;height:auto;border:1px solid var(--line);background:var(--bg)}
   .featured .meta{display:flex;gap:16px;align-items:center;font-size:10px;color:var(--dim)}
   .featured .meta em{font-style:normal;color:var(--pink)}
   .featured h3{margin:18px 0 0;font-size:clamp(34px,4.4vw,54px);line-height:1.15;letter-spacing:-.045em;font-weight:600}
@@ -206,6 +208,7 @@
     .system .meta span{display:inline;margin-top:0}
     .system .meta .repo-link{margin-top:0}
     .blog{grid-template-columns:1fr;gap:34px}
+    .atlas img{min-width:720px}
     .about{grid-template-columns:1fr;gap:28px}
     .footer-top{grid-template-columns:1fr;gap:28px}
     nav a:not(.repo){display:none}
